@@ -1,11 +1,13 @@
 import { Component, Input } from '@angular/core';
+import { RouterLink } from '@angular/router';
 
 @Component({
-  selector: 'app-project-card',
-  imports: [],
+  selector: 'project-card',
+  imports: [RouterLink],
   templateUrl: './project-card.html',
   styleUrl: './project-card.scss',
 })
 export class ProjectCard {
-
+  @Input() title: string = '';
+  @Input() url: string = '';
 }

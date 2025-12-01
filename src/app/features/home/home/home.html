@@ -1,0 +1,13 @@
+<header class="header">
+    <h1>Angular Mini Projects</h1>
+</header>
+<main>
+    <div class="card-container">
+        @for (project of projects; track project.title) {
+            <project-card 
+            [title]="project.title"
+            [url]="project.url"
+            ></project-card>
+        }
+    </div>
+</main>

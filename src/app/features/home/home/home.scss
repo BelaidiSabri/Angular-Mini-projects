@@ -1,0 +1,19 @@
+:host{
+    display: block;
+    background-color:#f6f6f6;
+    min-height: 100vh;
+}
+.header {
+    display: flex;
+    justify-content: center;
+    padding: 3rem;
+}
+.card-container {
+    max-width: 70%;
+    margin: auto;
+    border: 1px solid;
+    display: flex;
+    flex-wrap: wrap;
+    padding: 3rem;
+    gap: 2rem ;
+}
