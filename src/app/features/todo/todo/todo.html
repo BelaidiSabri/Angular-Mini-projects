@@ -1,1 +1,19 @@
-<p>todo works!</p>
+<div class="container">
+    <div class="todo-container">
+            todo
+            <form action="" (submit)="addTask(taskInput.value, $event)">
+                <label for="">enter task</label>
+                <input #taskInput type="text" name="" id="">
+                <button type="submit">submit</button>
+            </form>
+
+            <ul>
+                @for (task of tasks() ; track task.taskID){
+                    <li>
+                        {{task.taskText}}
+                        <button (click)="deleteTask(task.taskID)">delete</button>
+                    </li>
+                }
+            </ul>
+    </div>
+</div>
